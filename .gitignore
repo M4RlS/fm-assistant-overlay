@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build/
+dist/
+instalador/
+*.fm
+copilot_config.json
+cache_partida.pkl
+fm_fallos.log
+reporte_problema.txt
+debug_numero.png
+diagnostico_ocr.txt
+staff_diagnostico.txt
+.venv/
+venv/

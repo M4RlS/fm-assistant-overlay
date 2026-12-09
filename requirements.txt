@@ -1,0 +1,15 @@
+PyQt6
+fmsave
+numpy
+pandas
+pillow
+mss
+pytesseract
+easyocr
+torch
+torchvision
+keyboard
+pyautogui
+pyperclip
+psutil
+pyinstaller
