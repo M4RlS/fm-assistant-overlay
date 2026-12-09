@@ -59,6 +59,10 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## 📚 Documentación
+
+👉 **[Manual del proyecto: qué hace cada archivo](docs/MANUAL_DE_ARCHIVOS.md)** (con diagrama de cómo encajan las piezas)
+
 ## 🧩 Estructura
 
 ```
